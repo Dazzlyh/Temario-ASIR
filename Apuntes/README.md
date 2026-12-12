@@ -27,6 +27,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-11-05 · Lab 4 (parte 2): análisis forense con Sleuth Kit y Autopsy — caso RRHH (`fls`, `icat`, `mactime`, `foremost`, extensión falsa, línea temporal) + práctica](Ciber/2026-11-05_lab4-analisis-forense-sleuthkit-autopsy-caso-rrhh.md)
 - [2026-11-10 · Cierre del trimestre: ritmo del curso, repaso del Lab 4 y formato del examen (leer instrucciones, no escribirlas); **+ diapositivas (25/11): el caso en cuatro golpes, fallos típicos del informe, vídeo de Deloitte**](Ciber/2026-11-10_cierre-trimestre-repaso-lab4-y-formato-examen.md)
 - [2026-11-17 · Repaso para el simulacro: formato (15 test sin penalización + cortas + comandos), qué estudiar por apartado, tu lista contrastada y práctica con soluciones; **+ PDFs (25/11): los cuatro comandos de «interpretar», dimensionado del SAI sí entra**](Ciber/2026-11-17_repaso-simulacro-formato-examen-y-que-estudiar.md)
+- [2026-12-10 · Lab 5: concepto de shell reversa (bypass de firewall de entrada), denegación de servicio (DoS/DDoS) y defensas (*rate limiting*, `fail2ban`); **nota parcial, sin el procedimiento operativo**](Ciber/2026-12-10_lab5-shell-reversa-concepto-y-dos.md)
 
 ## IAW
 - [2026-09-14 · Clase 1: presentación del módulo](IAW/2026-09-14_clase1-presentacion.md)
@@ -108,6 +109,8 @@ Apuntes redactados para estudiar sin ver las grabaciones (módulo transversal si
 - [2026-11-17 · Causa/propósito/resultado (Unidad 2) + simulacro 25/11 y examen](Ingles/2026-11-17_tutoria-cause-purpose-result-y-simulacro.md)
 
 ## Pendiente / avisos
+
+- ⚠️ Ciber Lab 5 (10/12): nota solo con el concepto de shell reversa y DoS, sin el procedimiento operativo de creación/despliegue del payload (no se documenta ese tipo de contenido). Faltan por recibir un par de clases intermedias de este trimestre.
 
 - ⚠️ Ciber (PDFs del repaso del 17/11, recibidos el 25/11): el PDF corrige el audio: **dimensionar el SAI sí entra**; 2.2 y 2.3 enteros; autenticidad y no repudio no están en el material del Tema 1. Bloque «interpretar» (el que más puntúa): `nmap -sV`, `unshadow`+`john`, `dd`+`sha256sum`, ficha CVSS 9.8; la guía añade `gpg -c` y `rsync`+`cron`. Simulacro: martes 24/11 a las 19:00. Sin recibir: el documento del simulacro y su corrección.
 
