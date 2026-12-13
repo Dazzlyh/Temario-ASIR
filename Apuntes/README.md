@@ -113,6 +113,7 @@ Apuntes redactados para estudiar sin ver las grabaciones (módulo transversal si
 - [2026-11-03 · Tutoría: past simple vs continuous en incidencias IT](Ingles/2026-11-03_tutoria-past-simple-continuous-incidentes.md)
 - [2026-11-04 · Comparativos y superlativos](Ingles/2026-11-04_clase-comparativos-superlativos.md)
 - [2026-11-17 · Causa/propósito/resultado (Unidad 2) + simulacro 25/11 y examen](Ingles/2026-11-17_tutoria-cause-purpose-result-y-simulacro.md)
+- [2026-11-25 · Simulacro de aula 2 (Temas 1 y 2): examen completo de 30 preguntas + corrección propia (sin solucionario oficial)](Ingles/2026-11-25_simulacro-aula2-temas1-2-solucion.md)
 
 ## Pendiente / avisos
 
@@ -165,3 +166,4 @@ Apuntes redactados para estudiar sin ver las grabaciones (módulo transversal si
 - ⚠️ Ciber (5/11): el Lab 4 parte 2 fue con la imagen RRHH (Sleuth Kit/Autopsy), NO con Windows 7 (retos opcionales Forense 1-3). En `fls`, `*` = borrado, no robado. Actividad 1 forense: un solo caso, "hasta donde llegues". Faltan: enunciado del caso y solución del profesor.
 - ⚠️ Ciber (10/11 y 17/11): examen = 15 test (sin penalización) + preguntas cortas de 3-4 líneas + bloque de interpretar comandos (no escribirlos). Estudiar 1.2, 1.3, 1.5, 2.2, 2.3, 3.2-3.4 (3.4 ligera) y 4.2-4.4; ~~dimensionar el SAI no entra~~ (audio) → **sí entra según los PDFs del 25/11** (vatios ÷ 0,6 ≈ VA). Simulacro **no puntúa**: lo publica el **viernes 20/11** y lo resuelve en clase el **martes 24/11** (50 min + 10). Jamás "encriptar" (−0,25). Más teoría y labs más explicados en el 2.º trimestre (promesa del profesor). Diapositivas de repaso y simulacro: no recibidos.
 - ⚠️ Inglés (17/11): **simulacro NO puntuable el miércoles 25/11 a las 16:00** (test, ~30 preguntas sin confirmar); examen final común a todos los grupos, tipo test, Unidades 1 y 2. La profesora dijo que Digitalización y Sostenibilidad «no tienen examen», lo que contradice tu agenda de evaluación (sin verificar). No recibido: temario/PDFs/vídeos de Inglés, simulacro y transcripción del 18/11. Audio muy confuso en 20/10, 22/09 y 17/11.
+- ⚠️ Inglés (25/11, simulacro ya hecho): **30 preguntas confirmadas** (10 opción múltiple + 10 V/F + 10 huecos de un email), Temas 1-2. **Sin solucionario oficial de la profesora** — resuelto en la nota con corrección propia basada en gramática inglesa; si llega la clave oficial del foro, hay que contrastarla.
