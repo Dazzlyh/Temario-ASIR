@@ -2,7 +2,7 @@
 asignatura: Servicios en Red e Internet (SER)
 fecha: 2026-11-24
 tema: "Simulacro de los Temas 1 a 4 (enunciado, guía de estudio y repaso del profesor) y corrección comentada de la Actividad 1"
-fuente: PDFs del profesor recibidos el 25/11: SER_Simulacro_T1-4.pdf (5 págs., enunciado en blanco), SER_Simulacro_Guia_estudio.pdf (3), SER_Repaso_T1-4.pdf (3), SER_Repaso_T1-4_Presentacion.pdf (13) y SER_Actividad1_Correccion.pdf (1). No tengo la grabación del 24/11 ni la corrección oral del simulacro. Las respuestas de la hoja final son mías, derivadas de los PDFs del repaso (no hay clave oficial).
+fuente: PDFs del profesor recibidos el 25/11 (SER_Simulacro_T1-4.pdf, 5 págs. enunciado en blanco; SER_Simulacro_Guia_estudio.pdf; SER_Repaso_T1-4.pdf; SER_Repaso_T1-4_Presentacion.pdf; SER_Actividad1_Correccion.pdf) **+ actualización: transcripción de la clase de corrección en directo del propio 24/11** (42 min). **Tampoco en esta clase hay solucionario escrito**: el profesor corrige leyendo el enunciado y dando la respuesta de palabra. Mis respuestas de más abajo ya no son una suposición: están contrastadas y corregidas contra lo que dijo en clase.
 ---
 # SER · Simulacro T1-4 (martes 24/11) y corrección de la Actividad 1
 
@@ -135,38 +135,46 @@ aula  IN A     184.197.19.142
 
 ---
 
-# Mis respuestas (sin clave oficial; derivadas de los PDFs del repaso)
+# Corrección dada en clase el 24/11 (de palabra, sin solucionario escrito)
 
-## Test
+## Test — confirmado en directo
 
 1-a · 2-b · 3-c · 4-d · 5-a · 6-c · 7-b · 8-b · 9-a · 10-b · 11-a · 12-b · 13-a · 14-c · 15-b.
 
-## Cortas (esqueleto)
+**Coincide al 100 % con mi reconstrucción anterior.** Matices que añadió el profesor al leerlas:
+- **2 (PAT):** la lee con dudas en voz alta ("no me la sé bien"), pero el enunciado que tiene delante confirma **b) PAT (NAT con sobrecarga)**.
+- **4 (IPv6, 128 bits):** su truco mental es **"doblar siempre"**: IPv4 son 32 bits → el doble, 64 → el doble otra vez, **128**.
+- **9/10 (comandos `host`/`dig`):** un compañero (Manuel) avisa en clase de que `host -t mx dominio` o `dig +short` pueden devolver, según el dominio, **un CNAME antes de la IP final**, no solo la IP directa. Para este dominio concreto (`desplegando123.com`) no hay CNAME de por medio y la respuesta del enunciado (**a** y **b**) es correcta, pero **ojo en el examen real**: si el dominio tiene un alias CNAME, `dig +short` puede mostrar varias líneas (el CNAME y luego la IP), no solo "la IP".
+- **11 (carpeta por defecto):** la relaciona con el fichero `/etc/apache2/sites-available/000-default.conf`, que es donde se define esa ruta por defecto (`/var/www/html`).
+- Avisa de que **`host`, `dig` y `nslookup`** sirven los tres para esto (`nslookup` también existe en Mac): "quiero que salgáis del… usad distintas herramientas".
 
-- **A.** **TCP**: orientado a conexión y fiable (saludo de 3 pasos SYN, SYN-ACK, ACK; garantiza entrega y orden): web, correo, SSH. **UDP**: sin conexión ni garantías, rápido y ligero: DNS, DHCP, streaming.
-- **B.** **Discover**: el cliente, sin IP, pregunta por la red si hay servidor DHCP. **Offer**: el servidor ofrece una dirección libre. **Request**: el cliente pide esa dirección. **Ack**: el servidor confirma y entrega la concesión.
-- **C.** Un VirtualHost es una configuración que permite a un mismo Apache servir varios sitios. Con una sola IP, Apache mira la cabecera `Host:` (el nombre que pide el navegador), la compara con el `ServerName`/`ServerAlias` de cada VirtualHost y sirve el `DocumentRoot` correspondiente. Por eso hace falta el DNS: los nombres resuelven todos a la misma IP.
+## Cortas — confirmado en directo
 
-## D · Zona
+- **A. TCP/UDP:** confirma TCP = orientado a conexión (modelo cliente-servidor), UDP = datagrama, no orientado a conexión. Dice explícitamente que **no suele preguntar la teoría del saludo de 3 pasos a fondo** en esta pregunta corta, pero sí puede pedir "te pongo un servicio y lo explicas" (ver ejemplos de streaming y DNS). Ejemplos que cita él: TCP → HTTP, FTP; UDP → DNS, streaming.
+- **B. DORA:** confirma los 4 mensajes: **Discover** (el cliente pregunta si hay DHCP), **Offer** (el servidor ofrece una IP libre), **Request** (el cliente la pide) y **Ack** (el servidor confirma que esa IP queda asignada). Aclara que puede preguntarlo tanto en cortas como en test ("os pregunté DORA, y esto puede caer en cortas o en test").
+- **C. VirtualHost:** confirma que es el fichero que separa las webs dentro de un mismo servidor, permitiendo que varios dominios vayan a carpetas distintas aunque compartan IP; menciona que se puede hablar de `DocumentRoot`, de la cabecera `Host:` de la petición y del `ServerName`.
 
-1. **`aula` → 184.197.19.142** (registro A directo). **`www` es un CNAME**: alias del dominio principal, no tiene IP propia; se resuelve a `desplegando123.com.` y de ahí a **184.197.19.142** (un salto más).
-2. **MX 10:** el correo del dominio lo recibe `mail.desplegando123.com.` (el 10 es la prioridad; menor = antes), que resuelve por su A a 184.197.19.142. **TXT SPF** *(mío; el PDF solo dice «TXT, p. ej. SPF»)*: solo los servidores listados en el MX del dominio pueden enviar correo en su nombre (`mx`), y `-all` rechaza el resto (fallo duro).
-- *Detalles que puede pedir el examen (mío):* serial `2026112402` (formato fecha + nº; se sube al cambiar); dos NS (`dns1` y `dns2`); **`dns2` tiene otra IP (.150)**, así que el secundario está en otra máquina; el punto final de los FQDN.
+## D · Zona DNS — confirmado en directo
 
-## E · VirtualHost
+1. **`aula` → 184.197.19.142** (registro A directo). **`www`** es un **CNAME**: no resuelve él mismo, apunta al dominio principal (`desplegando123.com.`), que a su vez resuelve a la misma IP (**184.197.19.142**) — remarca que hay que fijarse en el tipo de registro antes de responder.
+2. **MX:** dice dónde está el servidor de correo del dominio (`mail.desplegando123.com.`). **TXT (`v=spf1 mx -all`):** es el registro **SPF**, una medida de **reputación**: le dice al mundo "estos son los servidores autorizados a enviar correo en mi nombre" para no acabar en spam. El profesor amplía (fuera de lo que pide el enunciado, pero lo deja caer para más adelante): para montar un servidor de correo de verdad hace falta, además del SPF, instalar **OpenDKIM** (firma los mensajes) y **OpenDMARC**; sin los tres, servicios como Gmail rechazan el correo.
 
-1. Atiende **`desplegando123.com` y `www.desplegando123.com`** (por `ServerAlias`), desde **`/var/www/html/desplegando123.com`**.
-2. **`Options -Indexes`** *(mío)*: desactiva el listado de la carpeta cuando no hay `index` (el «Index of /» que se vio el 3/11). **`+FollowSymLinks`**: sigue enlaces simbólicos. **`AllowOverride All`**: permite que un `.htaccess` de esa carpeta sobrescriba cualquier directiva (la guía de «proteger un sitio» usa `AuthConfig` para limitarlo a autenticación; `All` es más permisivo y Apache lo relee en cada petición). `Require all granted`: acceso para todos. `ServerAdmin`: contacto; `ErrorLog`/`CustomLog`: ficheros de log de errores y accesos.
-3. **HTTPS:** que el dominio resuelva y el sitio responda por el 80; abrir **443** en el grupo de seguridad; `sudo apt install -y certbot python3-certbot-apache`; `sudo certbot --apache -d desplegando123.com -d www.desplegando123.com`; aceptar la **redirección HTTP→HTTPS**. Certbot crea el VirtualHost `:443` con el certificado; probar `https://` y `sudo certbot renew --dry-run`.
+## E · VirtualHost — confirmado en directo
 
-## F · Comandos
+1. Atiende **`desplegando123.com`**, desde la carpeta que marca el `DocumentRoot`.
+2. **`Options -Indexes`:** confirmado — quita el listado automático de la carpeta cuando no hay un `index` (el "Index of /"). El profesor hace una demo en directo buscando páginas reales con "Index of" expuesto en Internet para que se vea el problema de seguridad que es dejarlo activado por defecto.
+3. **HTTPS con Certbot:** confirmado — Certbot se conecta, descarga un certificado para tu VirtualHost y crea automáticamente un segundo VirtualHost (`:443`) con una regla de redirección (`RewriteRule`) de HTTP a HTTPS. "Con que me contéis que instaláis Certbot y que redirige la página a HTTPS automáticamente, es suficiente" — no hace falta saber el detalle interno del rewrite.
 
-1. Pregunta al DNS por los **registros NS** del dominio: qué servidores de nombres lo gestionan.
-2. **Comprueba que el fichero de zona está bien escrito** (sintaxis y coherencia) para la zona `desplegando123.com`, **antes** de recargar BIND.
-3. **Recarga la configuración de Apache sin cortar el servicio** (tras cambiar un sitio).
-4. Pide **solo las cabeceras HTTP** (código 200/301/404…, servidor, etc.), sin descargar la página. *(Mío, (web): `-I` hace una petición HEAD.)*
+## F · Comandos — confirmado en directo
 
-## G · Dibujo (esqueleto)
+1. `host -t ns desplegando123.com` → pregunta **quién es el propietario (servidor de nombres) de la zona** de ese dominio.
+2. `named-checkzone` → **comprueba la sintaxis del fichero de zona** antes de aplicarlo.
+3. `systemctl reload apache2` → **recarga la configuración sin parar el servicio** (sirve para activar un VirtualHost nuevo). **Matiz importante:** esto **no vale igual si lo que cambia es un módulo** de Apache — un módulo nuevo exige `restart`, no `reload`; para VirtualHosts, `reload` es suficiente.
+4. `curl -I` → pide **solo las cabeceras HTTP**, sin descargar la página (como un `telnet` simplificado). Un compañero añade un aviso de seguridad real: esas cabeceras pueden filtrar la versión de Ubuntu, de Apache o de Nginx, y eso es justo lo que penalizan las auditorías de seguridad — motivo para ocultarlas cuando se vea bastionado.
+
+## G · Dibujo — confirmado en directo
+
+Mismo esquema de siempre: **un único servidor con Elastic IP**, haciendo de DNS (BIND9) y web (Apache) a la vez, sirviendo tres sitios (principal, `blog`, `aula`) y un cliente que primero pregunta al DNS y luego conecta por HTTP/HTTPS, con leyenda. El profesor no añade matices nuevos más allá de insistir en que se corrige **por elementos y conexiones, no por el dibujo en sí** (ya lo decía el 17/11).
 
 ```
 Cliente ──(1) ¿blog.desplegando123.com? (UDP 53)──▶ Servidor con Elastic IP <IP>
@@ -177,14 +185,14 @@ Cliente ──(3) HTTP :80 / HTTPS :443, Host: blog… ─▶ └─ Apache (web
                                                          └─ aula.desplegando123.com → /var/www/html/aula.desplegando123.com
 LEYENDA: flechas numeradas = orden de la consulta; :53 DNS, :80 HTTP, :443 HTTPS; <IP> = Elastic IP
 ```
-Se corrige **por elementos y conexiones**, no por el arte (17/11).
 
 ---
 
 ## Sin confirmar / sin recibir
 
-- **Corrección y nota del simulacro del 24/11** (qué respondió el profesor, qué falló la clase): sin recibir la grabación.
-- **Clave oficial de las respuestas:** no hay; las de arriba son mías.
+- **Clave oficial escrita:** sigue sin existir; esta corrección es de palabra, no hay PDF solucionario para SER.
+- **`dig +short` con CNAME de por medio:** sin confirmar cómo puntuaría el profesor si el examen de mayo usa un dominio con alias (ver aviso en el test, preguntas 9/10).
 - **Tu nota de la Actividad 1:** no consta en ningún PDF.
 - **Si el examen de mayo es igual** que el simulacro: lo dice el profesor; no lo he visto.
 - **Examen de mayo y `DHCPRELEASE`:** ver aviso arriba.
+- Próximo contenido anunciado (de pasada, logística): tras cerrar DNS/web, vienen **FTP**, **servidor de correo** (con el añadido de SPF/DKIM/DMARC) y **bastionado** de cada servicio; más adelante, **streaming** y una práctica de videoconferencia.
