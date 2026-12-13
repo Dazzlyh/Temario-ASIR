@@ -26,7 +26,8 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-11-03 · Clase 8 / Lab 4 (parte 1): adquisición con `dd` y Guymager (losetup -r, hash, .E01 vs dd raw), chuleta de comandos e informe pericial (estructura, Locard, Daubert)](Ciber/2026-11-03_lab4-adquisicion-dd-guymager-e-informe-pericial.md)
 - [2026-11-05 · Lab 4 (parte 2): análisis forense con Sleuth Kit y Autopsy — caso RRHH (`fls`, `icat`, `mactime`, `foremost`, extensión falsa, línea temporal) + práctica](Ciber/2026-11-05_lab4-analisis-forense-sleuthkit-autopsy-caso-rrhh.md)
 - [2026-11-10 · Cierre del trimestre: ritmo del curso, repaso del Lab 4 y formato del examen (leer instrucciones, no escribirlas); **+ diapositivas (25/11): el caso en cuatro golpes, fallos típicos del informe, vídeo de Deloitte**](Ciber/2026-11-10_cierre-trimestre-repaso-lab4-y-formato-examen.md)
-- [2026-11-17 · Repaso para el simulacro: formato (15 test sin penalización + cortas + comandos), qué estudiar por apartado, tu lista contrastada y práctica con soluciones; **+ PDFs (25/11): los cuatro comandos de «interpretar», dimensionado del SAI sí entra**](Ciber/2026-11-17_repaso-simulacro-formato-examen-y-que-estudiar.md)
+- [2026-11-17 · Repaso para el simulacro: formato (15 test sin penalización + cortas + comandos), qué estudiar por apartado, tu lista contrastada y práctica con soluciones; **+ PDFs (25/11): los cuatro comandos de «interpretar»; + corrección en directo (24/11): el dimensionado del SAI NO entra, se coló por error**](Ciber/2026-11-17_repaso-simulacro-formato-examen-y-que-estudiar.md)
+- [2026-11-24 · Corrección en clase del simulacro: solucionario comentado (test, cortas, interpretación) y aviso en directo de que el dimensionado del SAI NO entra](Ciber/2026-11-24_simulacro-correccion-en-clase.md)
 - [2026-12-10 · Lab 5: concepto de shell reversa (bypass de firewall de entrada), denegación de servicio (DoS/DDoS) y defensas (*rate limiting*, `fail2ban`); **nota parcial, sin el procedimiento operativo**](Ciber/2026-12-10_lab5-shell-reversa-concepto-y-dos.md)
 
 ## IAW
@@ -110,9 +111,10 @@ Apuntes redactados para estudiar sin ver las grabaciones (módulo transversal si
 
 ## Pendiente / avisos
 
+- ⚠️ Ciber (corrección del simulacro, 24/11): 2.2 y 2.3 enteros; autenticidad y no repudio no están en el material del Tema 1. Bloque «interpretar» (el que más puntúa): `nmap -sV`, `unshadow`+`john`, `dd`+`sha256sum`, ficha CVSS 9.8; la guía añade `gpg -c` y `rsync`+`cron`. **El dimensionado del SAI NO entra: el propio profesor dijo en directo que esa pregunta se coló por error** (corrige el aviso anterior basado en los PDFs). Nuevo aviso: habrá que saber dibujar criptografía asimétrica en el 2.º trimestre (Ciber o SAD, sin precisar). Próximo laboratorio de copias con Amazon S3.
+
 - ⚠️ Ciber Lab 5 (10/12): nota solo con el concepto de shell reversa y DoS, sin el procedimiento operativo de creación/despliegue del payload (no se documenta ese tipo de contenido). Faltan por recibir un par de clases intermedias de este trimestre.
 
-- ⚠️ Ciber (PDFs del repaso del 17/11, recibidos el 25/11): el PDF corrige el audio: **dimensionar el SAI sí entra**; 2.2 y 2.3 enteros; autenticidad y no repudio no están en el material del Tema 1. Bloque «interpretar» (el que más puntúa): `nmap -sV`, `unshadow`+`john`, `dd`+`sha256sum`, ficha CVSS 9.8; la guía añade `gpg -c` y `rsync`+`cron`. Simulacro: martes 24/11 a las 19:00. Sin recibir: el documento del simulacro y su corrección.
 
 - ⚠️ Ciber (10/11, diapositivas recibidas el 25/11): el vídeo proyectado era el de Deloitte «Companies like yours», no la solución del Forense 3 (esa sigue sin recibir). Contradicción sobre el «caso práctico»: el audio dice leer una instrucción de una herramienta; el PDF dice interpretar un escenario (`auth.log`, imagen, CVE, vector CVSS). Prepara las dos. Trimestre 2 (1/12): «ataques y defensa de redes» según el PDF.
 

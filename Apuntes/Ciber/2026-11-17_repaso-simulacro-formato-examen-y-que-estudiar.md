@@ -19,8 +19,8 @@ El profesor repasa los cuatro temas del trimestre con unas diapositivas, indica 
 > - **No se pide hacer forense**, solo conceptos: cadena de custodia, `dd`, hash y bloqueo en solo lectura.
 > - **Jamás «encriptar»:** lo repitió en serio (−0,25 por aparición, y solo lo perdonaría con una sonrisa al lado, en broma). Usa **cifrar/descifrar**.
 
-> [!warning] Actualización 25/11: los PDFs corrigen el audio en tres puntos
-> 1. **«Dimensionar el SAI no entra» (audio) → SÍ entra (PDFs).** El repaso, la guía y la hoja exprés lo ponen en el test y en «interpretar»: **vatios ÷ 0,6 ≈ VA**; ejemplo: **170 W → ~283 VA → SAI de 500–650 VA**; en Linux se vigila con **NUT**. **Estúdialo**: si el audio tenía razón, solo has perdido un minuto.
+> [!warning] Actualización 13/12: vuelco final sobre el dimensionado del SAI
+> 1. **El audio del 17/11 decía que no entra → los PDFs del 25/11 decían que sí entra → en la corrección en directo del simulacro (24/11) el profesor dice que esa pregunta "se le coló" y que "desaparecerá"**, porque esa práctica nunca se hizo en clase. Gana esta última palabra, dicha en directo sobre su propio simulacro: **no des por hecho que el dimensionado del SAI entra en el examen.** Repásalo igualmente por si acaso (cuesta poco: vatios ÷ 0,6 ≈ VA), pero no lo prioricés. Ver la [nota de la corrección del simulacro](2026-11-24_simulacro-correccion-en-clase.md).
 > 2. **Tema 2: 2.2 y 2.3 «enteros»** (PDF), no «por encima» ni «solo los tipos de SAI» (audio). Son «pocas páginas».
 > 3. **Autenticidad y no repudio «son complemento, no están en el material del Tema 1»** (PDF). Tus cuatro pilares (fiable, confidencial, íntegro, disponible) son los que entran.
 > Además: el PDF añade **qué dejar** (MITRE ATT&CK, bug bounty, precios de Zerodium/Pwn2Own, CPD por el mundo, escítala/César/Vigenère/Enigma, detalle de Torres de Hanói, estándares forenses de memoria) y **«los cuatro que hay que saber leer»** (ver abajo).
