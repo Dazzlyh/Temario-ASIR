@@ -42,6 +42,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-10-19 · Tema 3 Sesión 1 · Clase 5: gestores de contenidos (CMS), licencias e instalación de WordPress](IAW/2026-10-19_clase5-cms-wordpress-instalacion.md)
 - [2026-10-26 · Clase 6: WordPress por dentro (carpetas, wp-config, seguridad, categorías/etiquetas, post vs página)](IAW/2026-10-26_clase6-wordpress-estructura-seguridad-contenido.md)
 - [2026-11-23 · Simulacro: estructura confirmada del examen (20 test + casos prácticos de 7 puntos), Kahoot de repaso y caso práctico de academia resuelto (MVC, 3 capas, protocolos)](IAW/2026-11-23_simulacro-examen-formato-test-practica.md)
+- [2026-12-14 · Clase 7 (2.º trimestre): Tema 5 adaptación de gestores de contenidos (visual/funcional, elegir temas y plugins, copia y migración, `wp-config`/`.htaccess`, robots.txt, bloqueo de IP) + avisos de la actividad del 21/12](IAW/2026-12-14_clase7-tema5-adaptacion-gestores-contenidos.md)
 
 ## SAD
 - [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](SAD/2026-12-20_resumen-primer-trimestre.md)

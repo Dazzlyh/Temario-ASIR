@@ -13,3 +13,4 @@ Notas de clase. Índice completo en [Apuntes/README.md](../README.md#iaw).
 - [2026-10-19 · IAW · Clase 5 (19/10) · Gestores de contenidos (CMS), licencias y primera instalación de WordPress](2026-10-19_clase5-cms-wordpress-instalacion.md)
 - [2026-10-26 · IAW · Clase 6 (26/10) · WordPress por dentro: carpetas, `wp-config.php`, seguridad y contenido](2026-10-26_clase6-wordpress-estructura-seguridad-contenido.md)
 - [2026-11-23 · IAW · 23/11 · Simulacro: formato del examen, test de repaso y caso práctico (MVC + 3 capas)](2026-11-23_simulacro-examen-formato-test-practica.md)
+- [2026-12-14 · Clase 7: Tema 5, adaptación de gestores de contenidos y actividad del 21/12](2026-12-14_clase7-tema5-adaptacion-gestores-contenidos.md)
