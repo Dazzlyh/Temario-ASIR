@@ -3,6 +3,7 @@
 Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como vault de Obsidian (enlaces Markdown estándar). Los directorios de temario (`ASO/`, `SAD/`, …) en la raíz del repo **no se tocan**.
 
 ## ASO
+- [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](ASO/2026-12-20_resumen-primer-trimestre.md)
 - [2026-09-14 · Clase 1: presentación del módulo](ASO/2026-09-14_clase1-presentacion.md)
 - [2026-09-21 · Clase 2: primera clase de contenido (Linux básico)](ASO/2026-09-21_primera-clase-linux-basico.md)
 - [2026-09-28 · UD1 Linux básico](ASO/2026-09-28_ud1-linux-basico.md)
@@ -12,6 +13,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-11-23 · Simulacro: formato confirmado del examen final, Kahoot de repaso (18 preguntas) y los 3 tipos de ejercicio de scripting (escribir, refactorizar, encontrar errores)](ASO/2026-11-23_simulacro-examen-formato-y-practica.md)
 
 ## Ciberseguridad
+- [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](Ciber/2026-12-20_resumen-primer-trimestre.md)
 - [2026-09-15 · Clase 1: presentación del módulo](Ciber/2026-09-15_clase1-presentacion.md)
 - [2026-09-22 · Clase 2: los cuatro pilares](Ciber/2026-09-22_clase2-pilares.md)
 - [2026-09-22 · Práctica 1: tres demostraciones](Ciber/2026-09-22_practica1-tres-demostraciones.md)
@@ -32,6 +34,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-12-10 · Lab 5: concepto de shell reversa (bypass de firewall de entrada), denegación de servicio (DoS/DDoS) y defensas (*rate limiting*, `fail2ban`); **nota parcial, sin el procedimiento operativo**](Ciber/2026-12-10_lab5-shell-reversa-concepto-y-dos.md)
 
 ## IAW
+- [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](IAW/2026-12-20_resumen-primer-trimestre.md)
 - [2026-09-14 · Clase 1: presentación del módulo](IAW/2026-09-14_clase1-presentacion.md)
 - [2026-09-21 · Clase 2: arquitecturas web y cliente-servidor](IAW/2026-09-21_clase2-arquitecturas-cliente-servidor.md)
 - [2026-09-28 · Clase 3: modelo vista-controlador y Actividad 1](IAW/2026-09-28_clase3-mvc-actividad1.md)
@@ -41,6 +44,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-11-23 · Simulacro: estructura confirmada del examen (20 test + casos prácticos de 7 puntos), Kahoot de repaso y caso práctico de academia resuelto (MVC, 3 capas, protocolos)](IAW/2026-11-23_simulacro-examen-formato-test-practica.md)
 
 ## SAD
+- [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](SAD/2026-12-20_resumen-primer-trimestre.md)
 - [2026-09-16 · Clase 1: presentación del módulo](SAD/2026-09-16_clase1-presentacion.md)
 - [2026-09-21 · Laboratorio 0: día 0 del servidor](SAD/2026-09-21_lab0-dia0-servidor.md)
 - [2026-09-23 · Clase 2: principios de seguridad](SAD/2026-09-23_clase2-principios-seguridad.md)
@@ -58,6 +62,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-11-25 · Corrección en clase del simulacro (sin solucionario oficial, solo de palabra): test 12 preguntas, cortas y casos prácticos resueltos; confirma que el original SÍ cuenta en la 3-2-1](SAD/2026-11-25_simulacro-correccion-en-clase.md)
 
 ## SER
+- [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](SER/2026-12-20_resumen-primer-trimestre.md)
 - [2026-09-15 · Presentación del módulo](SER/2026-09-15_presentacion-modulo.md)
 - [2026-09-22 · Conceptos básicos de red: puertos, datagramas, NAT, protocolos](SER/2026-09-22_conceptos-red-puertos-nat.md)
 - [2026-09-23 · Laboratorio: SRV1 desde cero](SER/2026-09-23_laboratorio-srv1-linux-basico.md)
@@ -75,6 +80,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-11-24 · Simulacro T1-4 (enunciado en blanco, formato 15 test + 3 cortas + 4 casos) y corrección comentada de la Actividad 1; **+ corrección en clase del propio 24/11: todas las respuestas confirmadas de palabra**](SER/2026-11-24_simulacro-t1-4-enunciado-y-correccion-actividad1.md)
 
 ## SGBD
+- [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](SGBD/2026-12-20_resumen-primer-trimestre.md)
 - [2026-09-14 · Clase 1: presentación del módulo](SGBD/2026-09-14_clase1-presentacion.md)
 - [2026-09-21 · Tema 1: relacional, ANSI/SPARC y el rol del DBA](SGBD/2026-09-21_tema1-conceptos-relacional-ansi-sparc.md)
 - [2026-09-25 · Tutoría: instalación de SQL Express, MariaDB y Oracle](SGBD/2026-09-25_tutoria-instalacion-sgbd.md)
@@ -89,6 +95,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 
 ## Sostenibilidad
 Apuntes redactados para estudiar sin ver las grabaciones (clases quincenales, 5 unidades).
+- [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](Sostenibilidad/2026-12-20_resumen-primer-trimestre.md)
 - [2026-09-16 · Presentación del módulo: evaluación (50 % tests + 50 % examen presencial ≥ 5), calendario, convalidación y contenidos](Sostenibilidad/2026-09-16_presentacion-modulo-evaluacion.md)
 - [2026-10-07 · Unidad 1: aproximación a la sostenibilidad (Brundtland, hitos, límites planetarios, huella ecológica, peak oil, desigualdad) + práctica de la calculadora de huella](Sostenibilidad/2026-10-07_clase1-unidad1-aproximacion-sostenibilidad.md)
 - [2026-10-21 · Unidad 2: cambio climático, GEI, descarbonización y economía circular](Sostenibilidad/2026-10-21_clase2-sostenibilidad.md)
@@ -96,6 +103,7 @@ Apuntes redactados para estudiar sin ver las grabaciones (clases quincenales, 5 
 
 ## Digitalización
 Apuntes redactados para estudiar sin ver las grabaciones (clases quincenales, 5 temas).
+- [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](Digitalizacion/2026-12-20_resumen-primer-trimestre.md)
 - [2026-09-17 · Presentación del módulo: evaluación (5 tests + examen presencial ≥ 5), calendario y comunicación](Digitalizacion/2026-09-17_presentacion-modulo-evaluacion.md)
 - [2026-10-01 · Tema 1: qué es digitalizar, IT vs OT y convergencia IT/OT (+ caso práctico y teoría de refuerzo del temario)](Digitalizacion/2026-10-01_tema1-que-es-digitalizar-it-ot-convergencia.md)
 - [2026-10-15 · Tema 2: tecnologías habilitadoras digitales (IoT, big data, IA, blockchain, RA) y ejercicio problema → tecnología](Digitalizacion/2026-10-15_clase3-digitalizacion.md)
@@ -105,6 +113,7 @@ Apuntes redactados para estudiar sin ver las grabaciones (clases quincenales, 5 
 
 ## Inglés
 Apuntes redactados para estudiar sin ver las grabaciones (módulo transversal sin actividades evaluables; evaluación por tests + examen final común tipo test). [Índice de la asignatura](Ingles/README.md).
+- [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](Ingles/2026-12-20_resumen-primer-trimestre.md)
 - [2026-09-16 · Presentación: metodología híbrida, tipos de sesión, calendario y evaluación](Ingles/2026-09-16_presentacion-metodologia-calendario.md)
 - [2026-09-22 · Tutoría: práctica oral con distintos tiempos verbales](Ingles/2026-09-22_tutoria-practica-oral-tiempos-verbales.md)
 - [2026-10-06 · Tutoría: presente simple/continuo, adverbios de frecuencia y preguntas](Ingles/2026-10-06_tutoria-present-simple-continuous-frequency-adverbs.md)
