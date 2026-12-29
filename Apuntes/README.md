@@ -61,6 +61,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-11-11 · Tema 3: automatizar con cron, tar frente a rsync, RPO/RTO, ventana de copia, rotación GFS y Hanoi, política de copias](SAD/2026-11-11_tema3-cron-ventana-rotacion-gfs-hanoi-politica.md)
 - [2026-11-18 · Repaso Temas 1-3 y simulacro (25/11: 15 test + cortas + casos; qué entra) + autotest con soluciones](SAD/2026-11-18_repaso-simulacro-temas-1-2-3.md)
 - [2026-11-25 · Corrección en clase del simulacro (sin solucionario oficial, solo de palabra): test 12 preguntas, cortas y casos prácticos resueltos; confirma que el original SÍ cuenta en la 3-2-1](SAD/2026-11-25_simulacro-correccion-en-clase.md)
+- [2026-12-02 · Clase 11: inicio del 2.º trimestre (calendario, evaluación, Actividad 2 → 18/01) y Tema 4 seguridad lógica: mínimo privilegio, autenticación/MFA, las 3 A, usuarios/grupos/permisos en Linux y logs de acceso; avance de criptografía](SAD/2026-12-02_clase11-trimestre2-tema4-seguridad-logica.md)
 
 ## SER
 - [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](SER/2026-12-20_resumen-primer-trimestre.md)
@@ -127,6 +128,8 @@ Apuntes redactados para estudiar sin ver las grabaciones (módulo transversal si
 - [2026-11-25 · Simulacro de aula 2 (Temas 1 y 2): examen completo de 30 preguntas + corrección propia (sin solucionario oficial)](Ingles/2026-11-25_simulacro-aula2-temas1-2-solucion.md)
 
 ## Pendiente / avisos
+
+- ⚠️ SAD (02/12, 2.º trimestre): **Actividad 2 (copias) se entrega el 18/01**; simulacro 24/02; sin clase en Navidad (vuelta 13/01). La criptografía cae a nivel de explicación completa (simétrica, asimétrica, `openssl`, HTTPS con dibujo). **Sin confirmar:** si el enunciado de la Actividad 2 incluye un apartado de control de acceso lógico, y la fecha de entrega de la Actividad 3. La grabación se llama 02-12; Dani indicó 01/12 (martes): revisar la fecha del fichero.
 
 - ⚠️ SAD (corrección del simulacro, 25/11, sin solucionario oficial en PDF): test real de **12 preguntas** (no 15, pese a lo que dijo el profesor de primeras), cortas y casos prácticos resueltos de palabra en la nota del 25/11. **Confirma que el original SÍ cuenta** como una de las 3 copias de la 3-2-1 (corrige la duda del 18/11). Sin cerrar: la pregunta 7 del test (para qué sirve sobre todo el control de temperatura/humedad) y si entran MTTR/MTTD.
 
