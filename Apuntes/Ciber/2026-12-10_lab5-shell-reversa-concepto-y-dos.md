@@ -2,7 +2,7 @@
 asignatura: Ciberseguridad
 fecha: 2026-12-10
 tema: "Laboratorio 5: concepto de shell reversa (sin el procedimiento de construcción), denegación de servicio (DoS) y defensas básicas"
-fuente: transcripción de la clase (1 h 12 min). Nota parcial: no incluye el procedimiento operativo de creación y despliegue de la puerta trasera (ver aviso más abajo). Faltan por recibir, según Dani, un par de clases intermedias de este trimestre (una de ellas solo introducción al segundo trimestre).
+fuente: transcripción de la clase (1 h 12 min). Nota parcial: no incluye el procedimiento operativo de creación y despliegue de la puerta trasera (ver aviso más abajo). La clase de presentación del trimestre (01/12) ya está en el repo; si falta alguna otra clase intermedia, queda pendiente.
 ---
 # Ciber · Lab 5 (10/12) · Shell reversa: el concepto, y denegación de servicio
 
@@ -52,7 +52,7 @@ Clase de laboratorio, sin teoría previa (el profesor lo avisa al principio). In
 
 ## Dudas y cosas sin confirmar
 
-- **Clases intermedias:** según indicas, faltan por recibir un par de clases de este trimestre, una de ellas solo introducción al segundo trimestre. No las he incorporado a esta nota ni a la numeración de clases.
+- **Clases intermedias:** la clase de presentación del trimestre (01/12) está en [su propia nota](2026-12-01_clase11-trimestre2-presentacion.md). Si falta alguna otra clase intermedia, no está incorporada a esta nota ni a la numeración.
 - **Detalle exacto de `fail2ban` y del *rate limiting*:** mencionados por su nombre, sin configuración ni ejemplo concreto en el audio.
 - **Fecha exacta del laboratorio de ingeniería social:** no se dio una fecha cerrada en esta clase.
 

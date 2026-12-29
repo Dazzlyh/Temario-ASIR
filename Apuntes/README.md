@@ -31,6 +31,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-11-10 · Cierre del trimestre: ritmo del curso, repaso del Lab 4 y formato del examen (leer instrucciones, no escribirlas); **+ diapositivas (25/11): el caso en cuatro golpes, fallos típicos del informe, vídeo de Deloitte**](Ciber/2026-11-10_cierre-trimestre-repaso-lab4-y-formato-examen.md)
 - [2026-11-17 · Repaso para el simulacro: formato (15 test sin penalización + cortas + comandos), qué estudiar por apartado, tu lista contrastada y práctica con soluciones; **+ PDFs (25/11): los cuatro comandos de «interpretar»; + corrección en directo (24/11): el dimensionado del SAI NO entra, se coló por error**](Ciber/2026-11-17_repaso-simulacro-formato-examen-y-que-estudiar.md)
 - [2026-11-24 · Corrección en clase del simulacro: solucionario comentado (test, cortas, interpretación) y aviso en directo de que el dimensionado del SAI NO entra](Ciber/2026-11-24_simulacro-correccion-en-clase.md)
+- [2026-12-01 · Clase 11: presentación del Trimestre 2 (Temas 5-7, Actividad 2 → 8/02, calendario, simulacro 23/02, cómo se aprueba; sin temario nuevo)](Ciber/2026-12-01_clase11-trimestre2-presentacion.md)
 - [2026-12-10 · Lab 5: concepto de shell reversa (bypass de firewall de entrada), denegación de servicio (DoS/DDoS) y defensas (*rate limiting*, `fail2ban`); **nota parcial, sin el procedimiento operativo**](Ciber/2026-12-10_lab5-shell-reversa-concepto-y-dos.md)
 
 ## IAW
@@ -129,13 +130,14 @@ Apuntes redactados para estudiar sin ver las grabaciones (módulo transversal si
 
 ## Pendiente / avisos
 
+- ⚠️ Ciber (01/12, presentación del Trimestre 2): **Actividad 2 individual, 3 puntos, entrega el 8/02** (la explicación es el 26/01); simulacro **23/02** (no puntúa); Tema 5 entero el 15/12 (el 8/12 es festivo). El 5 sobre 10 del examen de mayo sigue siendo la puerta. Sin confirmar: si `fail2ban` y WireGuard entran en la Actividad 2 (la diapositiva 11 dice que sí, la 12 no los cita) y el calendario de laboratorios (solo se vio 3/12, 14/01 y 28/01). Precisiones mías sobre WannaCry (SMBv1, no «Samba»), KRACK frente a ataque de diccionario y TLS 1.2.
 - ⚠️ SAD (02/12, 2.º trimestre): **Actividad 2 (copias) se entrega el 18/01**; simulacro 24/02; sin clase en Navidad (vuelta 13/01). La criptografía cae a nivel de explicación completa (simétrica, asimétrica, `openssl`, HTTPS con dibujo). **Sin confirmar:** si el enunciado de la Actividad 2 incluye un apartado de control de acceso lógico, y la fecha de entrega de la Actividad 3. La grabación se llama 02-12; Dani indicó 01/12 (martes): revisar la fecha del fichero.
 
 - ⚠️ SAD (corrección del simulacro, 25/11, sin solucionario oficial en PDF): test real de **12 preguntas** (no 15, pese a lo que dijo el profesor de primeras), cortas y casos prácticos resueltos de palabra en la nota del 25/11. **Confirma que el original SÍ cuenta** como una de las 3 copias de la 3-2-1 (corrige la duda del 18/11). Sin cerrar: la pregunta 7 del test (para qué sirve sobre todo el control de temperatura/humedad) y si entran MTTR/MTTD.
 
 - ⚠️ Ciber (corrección del simulacro, 24/11): 2.2 y 2.3 enteros; autenticidad y no repudio no están en el material del Tema 1. Bloque «interpretar» (el que más puntúa): `nmap -sV`, `unshadow`+`john`, `dd`+`sha256sum`, ficha CVSS 9.8; la guía añade `gpg -c` y `rsync`+`cron`. **El dimensionado del SAI NO entra: el propio profesor dijo en directo que esa pregunta se coló por error** (corrige el aviso anterior basado en los PDFs). Nuevo aviso: habrá que saber dibujar criptografía asimétrica en el 2.º trimestre (Ciber o SAD, sin precisar). Próximo laboratorio de copias con Amazon S3.
 
-- ⚠️ Ciber Lab 5 (10/12): nota solo con el concepto de shell reversa y DoS, sin el procedimiento operativo de creación/despliegue del payload (no se documenta ese tipo de contenido). Faltan por recibir un par de clases intermedias de este trimestre.
+- ⚠️ Ciber Lab 5 (10/12): nota solo con el concepto de shell reversa y DoS, sin el procedimiento operativo de creación/despliegue del payload (no se documenta ese tipo de contenido). La clase de presentación del trimestre (01/12) ya está en el repo; si falta alguna otra clase intermedia, queda pendiente.
 
 
 - ⚠️ Ciber (10/11, diapositivas recibidas el 25/11): el vídeo proyectado era el de Deloitte «Companies like yours», no la solución del Forense 3 (esa sigue sin recibir). Contradicción sobre el «caso práctico»: el audio dice leer una instrucción de una herramienta; el PDF dice interpretar un escenario (`auth.log`, imagen, CVE, vector CVSS). Prepara las dos. Trimestre 2 (1/12): «ataques y defensa de redes» según el PDF.
