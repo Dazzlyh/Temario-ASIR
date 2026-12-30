@@ -33,6 +33,7 @@ Apuntes de clase completos, un fichero por clase/práctica. Carpeta usable como 
 - [2026-11-24 · Corrección en clase del simulacro: solucionario comentado (test, cortas, interpretación) y aviso en directo de que el dimensionado del SAI NO entra](Ciber/2026-11-24_simulacro-correccion-en-clase.md)
 - [2026-12-01 · Clase 11: presentación del Trimestre 2 (Temas 5-7, Actividad 2 → 8/02, calendario, simulacro 23/02, cómo se aprueba; sin temario nuevo)](Ciber/2026-12-01_clase11-trimestre2-presentacion.md)
 - [2026-12-10 · Lab 5: concepto de shell reversa (bypass de firewall de entrada), denegación de servicio (DoS/DDoS) y defensas (*rate limiting*, `fail2ban`); **nota parcial, sin el procedimiento operativo**](Ciber/2026-12-10_lab5-shell-reversa-concepto-y-dos.md)
+- [2026-12-15 · Clase 13: Tema 5, seguridad activa (cuatro frentes y sus defensas, antivirus, cortafuegos, IDS/IPS, actualizaciones, redes públicas, casos reales)](Ciber/2026-12-15_clase13-tema5-seguridad-activa.md)
 
 ## IAW
 - [2026-12-20 · **Resumen del primer trimestre** (por tarea/sistema, con formato del examen y trampas del simulacro)](IAW/2026-12-20_resumen-primer-trimestre.md)
